@@ -1,0 +1,11 @@
+[project]
+name = "fed-signals"
+version = "1.0.0"
+description = "Which technical trading signals can you trust around FOMC announcements?"
+requires-python = ">=3.11"
+authors = [{ name = "Mason Trinkner" }, { name = "Anthony Sardina" }]
+license = "MIT"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
